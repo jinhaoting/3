@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>作业1 图文混排表格表单</title>
+    <style>
+        body{
+            width: 900px;
+            margin: 0 auto;
+            font-family: "微软雅黑";
+        }
+        /* 图文混排样式 */
+        .pic{
+            width: 220px;
+            float: left;
+            margin: 0 15px 10px 0;
+            border: 2px solid #666;
+            border-radius: 8px;
+        }
+        p{
+            font-size: 16px;
+            line-height: 1.8;
+            text-indent: 2em;
+        }
+        /* 表格样式 */
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+        }
+        td,th{
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+        th{
+            background-color: #3498db;
+            color: white;
+        }
+        /* 表单样式 */
+        form{
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 10px;
+        }
+        input{
+            margin: 8px 0;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h2>网页图文混排内容</h2>
+    <!-- 图文混排 -->
+    <img src="../../图片/Screenshots/屏幕截图 2025-09-20 143828.png" class="pic" alt="风景图片">
+    <p>清晨的自然风光格外秀丽，远处的群山笼罩在淡淡的薄雾之中，湖面平静得如同镜面，倒映着蓝天与白云。微风拂过岸边的草木，带来清新的空气，让人内心平静放松。我们可以使用图片浮动属性，轻松实现文字环绕图片的图文混排效果，再配合段落缩进与行高，优化文字阅读体验。</p>
+    <div style="clear: both;"></div>
+
+    <!-- 表格 -->
+    <h3>信息表格</h3>
+    <table>
+        <tr>
+            <th>序号</th>
+            <th>姓名</th>
+            <th>学号</th>
+            <th>成绩</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>张三</td>
+            <td>2026001</td>
+            <td>92</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>李四</td>
+            <td>2026002</td>
+            <td>88</td>
+        </tr>
+    </table>
+
+    <!-- 表单 -->
+    <h3>用户信息表单</h3>
+    <form>
+        用户名：<input type="text" name="username"><br>
+        密码：<input type="password" name="pwd"><br>
+        性别：
+        <input type="radio" name="sex" value="男">男
+        <input type="radio" name="sex" value="女">女<br>
+        爱好：
+        <input type="checkbox">看书
+        <input type="checkbox">运动
+        <input type="checkbox">摄影<br>
+        <input type="submit" value="提交">
+        <input type="reset" value="重置">
+    </form>
+</body>
+</html>
